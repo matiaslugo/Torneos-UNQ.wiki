@@ -21,6 +21,9 @@ La tabla de posiciones contara con las siguientes columnas:
 
 Las posiciones deberan actualizarse, al finalizar cada fecha.
 
+## Resultados de los partidos
 
+En el home de la aplicación podra ver los resultados de los partidos jugados.
+Los resultados deben actualizarse al finalizar cada fecha, seran cargados manualmente por el usuario.
 
    
