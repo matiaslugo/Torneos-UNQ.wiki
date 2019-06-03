@@ -2,8 +2,8 @@
 
 ## Cargar Equipo Masivamente(por medio de Excel)
 
-Cuando el usuario ingresa a la aplicación.Debe hacer click en el menu "Cargar Equipo".
-Ingresar el archivo excel, presionando el boton "Browse". Tenga en cuenta lo siguiente al cargar el archivo:
+Cuando el usuario ingresa a la aplicación.Debe hacer click en el menu "Cargar Equipo".Ingresar el archivo excel, presionando el boton "Browse". 
+Tenga en cuenta lo siguiente al cargar el archivo:
    * El nombre del archivo debe ser igual al nombre del equipo.
    * Los datos de los jugadores deberan estar bien cargados, para evitar errores.  
 Presionar el boton Cargar.
