@@ -12,7 +12,7 @@ Una vez cargado el equipo, podra visualizarlo desde el menu "Equipos".
 
 ### Diagrama de arquitectura del caso de uso
 
-![Screenshot](DiagramaCargarEquipo.png) 
+![Screenshot](https://github.com/matiaslugo/Torneos-UNQ/blob/master/DiagramaCargarEquipo.png) 
 
 ## Página para visualizar Equipos
 
