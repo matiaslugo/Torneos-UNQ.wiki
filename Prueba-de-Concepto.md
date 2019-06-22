@@ -10,7 +10,7 @@ Presionar el boton Cargar.
 Una vez cargado el equipo, podra visualizarlo desde el menu "Equipos".
 
 
-### Diagrama del caso de uso
+### Diagrama de arquitectura del caso de uso
 
 ![Screenshot](DiagramaCargarEquipo.png) 
 
