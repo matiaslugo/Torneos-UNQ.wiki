@@ -21,6 +21,6 @@ correctamente ingresando al menú de Equipos.
 
 Si el usuario realiza una carga de equipo y no lo visualiza en la paǵina de Equipos, es porque ocurrio algún error durante la carga de equipo.
 
-### Diagrama de casos de uso
+## Diagrama de casos de uso
 
 ![Screenshot](https://github.com/matiaslugo/Torneos-UNQ/blob/master/Diagrama%20Casos%20de%20Uso%20Entrega%201.jpg) 
