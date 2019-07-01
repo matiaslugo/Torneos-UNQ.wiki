@@ -9,11 +9,6 @@ Tenga en cuenta lo siguiente al cargar el archivo:
 Presionar el boton Cargar.
 Una vez cargado el equipo, podra visualizarlo desde el menu "Equipos".
 
-
-### Diagrama de arquitectura del caso de uso
-
-![Screenshot](https://github.com/matiaslugo/Torneos-UNQ/blob/master/DiagramaCargarEquipo.png) 
-
 ## Página para visualizar Equipos
 
 Cuando el usuario finaliza la carga de equipo por medio de la planilla excel, podra corroborar que el equipo se cargo
