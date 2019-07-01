@@ -23,4 +23,4 @@ Si el usuario realiza una carga de equipo y no lo visualiza en la paǵina de Equ
 
 ### Diagrama de casos de uso
 
-https://github.com/matiaslugo/Torneos-UNQ/blob/master/DiagramaCasosdeUsoEntrega1.jpg
+![Screenshot](https://github.com/matiaslugo/Torneos-UNQ/blob/master/DiagramaCasosdeUsoEntrega1.jpg) 
