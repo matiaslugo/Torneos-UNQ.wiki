@@ -18,4 +18,4 @@ Si el usuario realiza una carga de equipo y no lo visualiza en la paǵina de Equ
 
 ## Diagrama de casos de uso
 
-![Screenshot](https://github.com/matiaslugo/Torneos-UNQ/blob/master/Diagrama%20Casos%20de%20Uso%20Entrega%201.jpg) 
+![Screenshot](Diagrama Casos de Uso Prueba de Concepto.jpg) 
