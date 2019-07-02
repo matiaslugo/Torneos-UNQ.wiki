@@ -26,4 +26,7 @@ Las posiciones deberan actualizarse, al finalizar cada fecha.
 En el home de la aplicación podra ver los resultados de los partidos jugados.
 Los resultados deben actualizarse al finalizar cada fecha, seran cargados manualmente por el usuario.
 
+## Diagrama de casos de uso
+
+![Screenshot](https://github.com/matiaslugo/Torneos-UNQ/blob/master/Diagrama%20Casos%20de%20Uso%20Prueba%20de%20Concepto.jpg)
    
