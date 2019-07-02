@@ -28,5 +28,5 @@ Los resultados deben actualizarse al finalizar cada fecha, seran cargados manual
 
 ## Diagrama de casos de uso
 
-![Screenshot](https://github.com/matiaslugo/Torneos-UNQ/blob/master/Diagrama%20Casos%20de%20Uso%20Prueba%20de%20Concepto.jpg)
+![Screenshot](https://github.com/matiaslugo/Torneos-UNQ/blob/master/Diagrama%20Casos%20de%20Uso%20Entrega%201.jpg)
    
