@@ -12,3 +12,7 @@ El usuario, con el rol "Admin" o "Organizador", ingresara al menu "Equipos" y cu
 
 Se requiere asegurar las distintas peticiones que se le hará al backend para que los mismos no sean utilizado por cualquier persona ajena a los administradores de la web. Por este motivo se implementarar distintos roles con Spring Security para asegurar las peticiones cruciales.
 
+## Diagrama de casos de uso
+
+![Screenshot](https://github.com/matiaslugo/Torneos-UNQ/blob/master/Diagrama%20Casos%20de%20Uso%20Entrega%202.jpg)
+   
