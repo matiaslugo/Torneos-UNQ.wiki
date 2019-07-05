@@ -24,11 +24,11 @@ El sistema debe generar el fixture automaticamente cuando se presione el boton "
 
 ### Usuario
 
-El usuario administrador, sera el encargado de cargar los resultados del partido y tambien la estadisticas de cada jugador. 
+El usuario administrador, sera el encargado de cargar los resultados del partido y tambien las estadisticas de cada jugador. 
 
 ### Sistema
 
-Cuando el usuario actualice las estadisticas de un partido, luego de guardar la operación el sistema actualizará automaticamente la tabla de posiciones.
+Cuando el usuario actualice las estadísticas de un partido, luego de guardar la operación el sistema actualizará automaticamente la tabla de posiciones.
 
 ## Diagrama de casos de uso
 
