@@ -8,6 +8,7 @@ Cuando presione el boton Cargar Foto se abrira una ventana para que cargue una i
 
 ### Sistema 
 El sistema se encargara de mostrar una imagen por defecto, si el jugador no posee una foto cargada.
+
 Cuando el usuario finalice con la carga de la foto, el sistema guardara la imagen y recargara la página para visualizar la foto cargada.
 
 ## Tabla de Posiciones
