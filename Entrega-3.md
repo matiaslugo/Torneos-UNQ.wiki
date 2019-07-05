@@ -1,13 +1,37 @@
 # Casos de Uso
 
 ## Pantalla de Login
-El usuario que tenga permiso para iniciar sesión, tendra que tener disponible una pantalla para poder loguearse. Se le pedira nombre de usuario y contraseña.
+
+### Usuario
+
+El usuario que tenga permiso para iniciar sesión podra loguearse para realizar tareas de administrador en la aplicación.
+
+### Sistema
+
+El sistema tendra disponible una pantalla para poder loguearse. Donde se solicitara nombre de usuario y contraseña.
 
 ## Implementación de Roles
-Se agrego distintos roles para que los usuarios, que posean cuenta, puedan modificar jugadores, crear torneos, generar un fixture de manera automatica, etc.
+
+### Usuario
+
+El usuario va a poder generar distintos roles para el uso de la aplicación.
+
+De esta manera solo los usuarios autorizados, van a poder modificar jugadores, crear torneos, generar un fixture de manera automatica, etc.
+
+### Sistema
+
+El sistema debera validar el rol de cada usuario y restringir los menues y las acciones que correspondan a cada rol.
 
 ## ABM Torneos
-El usuario, con el rol "Admin" o "Organizador", ingresara al menu "Torneos" y cuando presione el boton "Generar Torneo", podrá visualizar crear un nuevo torneo. Tambien se le da la posibilidad de incribir equipos a este torneo y ademas la posibilidad de eliminarlo.
+
+### Usuario
+
+El usuario, con el rol "Admin" o "Organizador", podra crear un nuevo torneo. 
+Tambien se le da la posibilidad de incribir equipos a este torneo y ademas la posibilidad de eliminarlo.
+
+### Sistema
+
+El sistema contara con el menu "Torneos" para que el usuario pueda crear modificar y eliminar torneos.
 
 ## Diagrama de casos de uso
 
