@@ -4,9 +4,10 @@
 
 ### Usuario
 
+El usuario debera crear un excel con los jugadores que pertenecen al equipo que se quiere cargar. 
+
 Cuando el usuario ingresa a la aplicación.Debe hacer click en el menu "Cargar Equipo".
-Ingresar el archivo excel, presionando el boton "Browse".
-Presionar el boton Cargar.
+Ingresar el archivo excel, presionando el boton "Browse".Presionar el boton Cargar.
 
 ### Sistema
  
