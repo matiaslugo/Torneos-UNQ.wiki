@@ -18,10 +18,6 @@ El sistema en el menu "Equipos",cuando  el usuario presione el boton "Ver Planti
 
 ## Seguridad a la Web
 
-### Usuario
-
-El usuario va a poder generar distintos roles para el uso de la aplicación.
-
 ### Sistema
 
 El sistema debera tener securizadas los servicios del backend para que no sean utilizados por cualquier persona ajena a los administradores de la web. 
