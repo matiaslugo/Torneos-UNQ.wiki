@@ -4,7 +4,8 @@
 
 ### Usuario
 El usuario ingresa al menú de Equipos donde seleccionara uno, luego tendra que seleccionar un jugador del listado para cargar su foto personal.
-Cuando presione el boton Cargar Foto se abrira una ventana para que cargue una imagen desde su maquina.
+
+Cuando presione el boton Cargar Foto se abrira una ventana para que cargue una imagen desde su máquina.
 
 ### Sistema 
 El sistema se encargara de mostrar una imagen por defecto, si el jugador no posee una foto cargada.
@@ -15,6 +16,7 @@ Cuando el usuario finalice con la carga de la foto, el sistema guardara la image
 
 ### Usuario
 El usuario al ingresar al home de la aplicación podrá ver la tabla de posiciones actualizada.
+
 El usuario administrador debe encargarse de actualizar las posiciones, al finalizar cada fecha.
 
 ### Sistema
