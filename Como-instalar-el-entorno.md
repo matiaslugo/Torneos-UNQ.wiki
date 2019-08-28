@@ -24,3 +24,4 @@
 ### Instalar Mysql
 `sudo apt-get install mysql-server`
 
+# Configurar el entorno
