@@ -1,4 +1,4 @@
-# Requerimientos
+# Requerimientos Previos
 
 * Java 8 (OpenJDK 8)
 * Apache Maven 3.6.1
@@ -24,4 +24,4 @@
 ### Instalar Mysql
 `sudo apt-get install mysql-server`
 
-# Configurar el entorno
+# Procedimiento de Instalación
