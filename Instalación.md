@@ -16,7 +16,9 @@
 `sudo add-apt-repository --yes https://adoptopenjdk.jfrog.io/adoptopenjdk/deb/`
 
 `sudo apt update`
+
 `sudo apt install adoptopenjdk-8-hotspot`
+
 `java -version`
 
 ### Instalar Apache Maven
@@ -34,8 +36,11 @@
 ### Instalar Mysql
 
 `sudo apt update`
+
 `wget https://dev.mysql.com/get/mysql-apt-config_0.8.13-1_all.deb`
+
 `sudo apt update`
+
 `sudo apt install mysql-server`
 
 # Procedimiento de Instalación
