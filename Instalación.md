@@ -62,6 +62,8 @@ Crear en el motor de MySql una base de datos, con el nombre **torneo_unq**.
 ## Levantar Cliente
 
 * Clonar el repositorio desde https://github.com/VictorQAC/torneos-unq-frontend/tree/dev.
-* Abrir una terminal y posicionarse dentro de la carpeta torneos-unq-frontend y ejecutar los siguientes comandos: 
-  **npm install**
+* Abrir una terminal y posicionarse dentro de la carpeta torneos-unq-frontend y ejecutar los siguientes comandos:
+ 
+  **npm install**.
+
   **npm start**.
