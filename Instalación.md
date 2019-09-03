@@ -51,3 +51,17 @@
 ## Crear la base de datos
 
 Crear en el motor de MySql una base de datos, con el nombre **torneo_unq**.
+
+`>> CREATE DATABASE torneo_unq;`
+
+## Levantar Backend
+
+* Clonar el repositorio desde https://github.com/matiaslugo/TorneosUNQ-Backend/tree/dev.
+* Abrir una terminal y posicionarse dentro de la carpeta TorneosUNQ-Backend y ejecutar el siguiente comando **mvn spring-boot:run**.
+
+## Levantar Cliente
+
+* Clonar el repositorio desde https://github.com/VictorQAC/torneos-unq-frontend/tree/dev.
+* Abrir una terminal y posicionarse dentro de la carpeta torneos-unq-frontend y ejecutar los siguientes comandos: 
+  **npm install**
+  **npm start**.
