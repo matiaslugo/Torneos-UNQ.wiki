@@ -50,4 +50,4 @@
 
 ## Crear la base de datos
 
-Crear en el motor de MySql una base de datos, con el nombre torneo_unq.
+Crear en el motor de MySql una base de datos, con el nombre **torneo_unq**.
