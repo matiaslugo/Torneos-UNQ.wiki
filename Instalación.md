@@ -29,9 +29,12 @@
 
 ### Instalar NodeJs
 
-`sudo apt-get update`
+`sudo apt-get install curl software-properties-common`
+
+`curl -sL https://deb.nodesource.com/setup_12.x | sudo bash -`
+
 `sudo apt-get install nodejs`
-`sudo apt-get install npm`
+
 
 ### Instalar Mysql
 
@@ -44,3 +47,5 @@
 `sudo apt install mysql-server`
 
 # Procedimiento de Instalación
+
+create database torneo_unq
