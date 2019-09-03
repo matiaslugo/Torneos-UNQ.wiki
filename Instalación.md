@@ -67,3 +67,5 @@ Crear en el motor de MySql una base de datos, con el nombre **torneo_unq**.
   **npm install**.
 
   **npm start**.
+
+* Ingresar desde un navegador a la dirección localhost:3000 para verificar que la aplicación esta funcionando.
