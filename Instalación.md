@@ -42,7 +42,7 @@
 
 `wget https://dev.mysql.com/get/mysql-apt-config_0.8.13-1_all.deb`
 
-`sudo dpkg -i mysql-apt-config_0.8.13-1_all.deb`
+`sudo dpkg -i mysql-apt-config*`
 
 Luego de chequear que se instalara MySql Server & Cluster, seleccionar del menu la opción "Ok".
 
