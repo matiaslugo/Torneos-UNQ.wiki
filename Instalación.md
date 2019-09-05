@@ -44,7 +44,7 @@
 
 `sudo dpkg -i mysql-apt-config_0.8.13-1_all.deb`
 
-Luego de chequear que se instalara MySql Server, seleccionar del menu la opción Ok.
+Luego de chequear que se instalara MySql Server & Cluster, seleccionar del menu la opción "Ok".
 
 `sudo apt update`
 
